@@ -133,8 +133,8 @@ On Ubuntu 24.04 or WSL:
 
 ```bash
 sudo apt install iverilog verilator gtkwave klayout
-git clone https://github.com/rishivexe-alt/hierarchical-12kb-ram.git
-cd hierarchical-12kb-ram
+git clone https://github.com/rishivexe-alt/INCEPT-RAM-12.git
+cd INCEPT-RAM-12
 
 bash scripts/sim.sh          # lint and the full RTL regression
 ```
