@@ -1,0 +1,193 @@
+{
+    "DESIGN_NAME": "ram_12kb_top",
+    "VERILOG_FILES": [
+        "dir::../../rtl/ram_12kb_top.v",
+        "dir::../../rtl/ram_bank_4kb.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20.0,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [
+        0,
+        0,
+        2592,
+        1928
+    ],
+    "PL_TARGET_DENSITY_PCT": 30,
+    "MACROS": {
+        "ram_block_1kb": {
+            "instances": {
+                "u_bank0.u_blk0": {
+                    "location": [
+                        60,
+                        80
+                    ],
+                    "orientation": "N"
+                },
+                "u_bank0.u_blk1": {
+                    "location": [
+                        60,
+                        542
+                    ],
+                    "orientation": "N"
+                },
+                "u_bank0.u_blk2": {
+                    "location": [
+                        60,
+                        1004
+                    ],
+                    "orientation": "N"
+                },
+                "u_bank0.u_blk3": {
+                    "location": [
+                        60,
+                        1466
+                    ],
+                    "orientation": "N"
+                },
+                "u_bank1.u_blk0": {
+                    "location": [
+                        904,
+                        80
+                    ],
+                    "orientation": "N"
+                },
+                "u_bank1.u_blk1": {
+                    "location": [
+                        904,
+                        542
+                    ],
+                    "orientation": "N"
+                },
+                "u_bank1.u_blk2": {
+                    "location": [
+                        904,
+                        1004
+                    ],
+                    "orientation": "N"
+                },
+                "u_bank1.u_blk3": {
+                    "location": [
+                        904,
+                        1466
+                    ],
+                    "orientation": "N"
+                },
+                "u_bank2.u_blk0": {
+                    "location": [
+                        1748,
+                        80
+                    ],
+                    "orientation": "N"
+                },
+                "u_bank2.u_blk1": {
+                    "location": [
+                        1748,
+                        542
+                    ],
+                    "orientation": "N"
+                },
+                "u_bank2.u_blk2": {
+                    "location": [
+                        1748,
+                        1004
+                    ],
+                    "orientation": "N"
+                },
+                "u_bank2.u_blk3": {
+                    "location": [
+                        1748,
+                        1466
+                    ],
+                    "orientation": "N"
+                }
+            },
+            "gds": [
+                "dir::macro/gds/ram_block_1kb.gds"
+            ],
+            "lef": [
+                "dir::macro/lef/ram_block_1kb.lef"
+            ],
+            "vh": [
+                "dir::macro/vh/ram_block_1kb.vh"
+            ],
+            "lib": {
+                "nom_tt_025C_1v80": [
+                    "dir::macro/lib/nom_tt_025C_1v80.lib"
+                ],
+                "nom_ss_100C_1v60": [
+                    "dir::macro/lib/nom_ss_100C_1v60.lib"
+                ],
+                "nom_ff_n40C_1v95": [
+                    "dir::macro/lib/nom_ff_n40C_1v95.lib"
+                ],
+                "min_tt_025C_1v80": [
+                    "dir::macro/lib/min_tt_025C_1v80.lib"
+                ],
+                "min_ss_100C_1v60": [
+                    "dir::macro/lib/min_ss_100C_1v60.lib"
+                ],
+                "min_ff_n40C_1v95": [
+                    "dir::macro/lib/min_ff_n40C_1v95.lib"
+                ],
+                "max_tt_025C_1v80": [
+                    "dir::macro/lib/max_tt_025C_1v80.lib"
+                ],
+                "max_ss_100C_1v60": [
+                    "dir::macro/lib/max_ss_100C_1v60.lib"
+                ],
+                "max_ff_n40C_1v95": [
+                    "dir::macro/lib/max_ff_n40C_1v95.lib"
+                ]
+            },
+            "nl": [
+                "dir::macro/nl/ram_block_1kb.nl.v"
+            ],
+            "pnl": [
+                "dir::macro/pnl/ram_block_1kb.pnl.v"
+            ],
+            "spice": [
+                "dir::macro/spice/ram_block_1kb.spice"
+            ],
+            "spef": {
+                "min_*": [
+                    "dir::macro/spef/min/ram_block_1kb.min.spef"
+                ],
+                "nom_*": [
+                    "dir::macro/spef/nom/ram_block_1kb.nom.spef"
+                ],
+                "max_*": [
+                    "dir::macro/spef/max/ram_block_1kb.max.spef"
+                ]
+            }
+        }
+    },
+    "PDN_MACRO_CONNECTIONS": [
+        "u_bank0.u_blk0 VPWR VGND VPWR VGND",
+        "u_bank0.u_blk1 VPWR VGND VPWR VGND",
+        "u_bank0.u_blk2 VPWR VGND VPWR VGND",
+        "u_bank0.u_blk3 VPWR VGND VPWR VGND",
+        "u_bank1.u_blk0 VPWR VGND VPWR VGND",
+        "u_bank1.u_blk1 VPWR VGND VPWR VGND",
+        "u_bank1.u_blk2 VPWR VGND VPWR VGND",
+        "u_bank1.u_blk3 VPWR VGND VPWR VGND",
+        "u_bank2.u_blk0 VPWR VGND VPWR VGND",
+        "u_bank2.u_blk1 VPWR VGND VPWR VGND",
+        "u_bank2.u_blk2 VPWR VGND VPWR VGND",
+        "u_bank2.u_blk3 VPWR VGND VPWR VGND"
+    ],
+    "STA_MACRO_PRIORITIZE_NL": false,
+    "CTS_DISTANCE_BETWEEN_BUFFERS": 300,
+    "CTS_CLK_MAX_WIRE_LENGTH": 400,
+    "CTS_MAX_CAP": 0.25,
+    "CTS_MAX_SLEW": 0.5,
+    "PL_RESIZER_HOLD_SLACK_MARGIN": 1.4,
+    "PL_RESIZER_HOLD_MAX_BUFFER_PCT": 100,
+    "RSZ_CORNERS": [
+        "nom_tt_025C_1v80",
+        "nom_ss_100C_1v60",
+        "nom_ff_n40C_1v95"
+    ],
+    "RUN_HEURISTIC_DIODE_INSERTION": true,
+    "DRT_THREADS": 4
+}
