@@ -4,11 +4,6 @@
 
 **A 3-bank, 12KB memory taken from Verilog to a routed SkyWater 130 nm layout, entirely with open-source tools.**
 
-[![RTL tests](https://github.com/rishivexe-alt/hierarchical-12kb-ram/actions/workflows/rtl-tests.yml/badge.svg)](https://github.com/rishivexe-alt/hierarchical-12kb-ram/actions/workflows/rtl-tests.yml)
-![Verilog](https://img.shields.io/badge/HDL-Verilog-blue)
-![PDK](https://img.shields.io/badge/PDK-SkyWater%20130nm-purple)
-![Flow](https://img.shields.io/badge/flow-OpenLane%202-orange)
-
 <img src="results/screenshots/06_chip_12kb_full.png" width="760" alt="Routed layout of the 12KB RAM">
 
 *The routed chip: 2592 × 1928 µm. Each column is one 4KB bank, built from four 1KB blocks.*
